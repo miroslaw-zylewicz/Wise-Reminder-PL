@@ -1,4 +1,4 @@
-<b>Wise Reminder 2.0.4.219 na oficjalnej stronie:</b>
+<b>Wise Reminder 2.0.5.220 na oficjalnej stronie:</b>
 
 https://www.wisecleaner.com/wise-reminder.html
 
